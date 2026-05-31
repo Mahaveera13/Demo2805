@@ -1,3 +1,6 @@
+
+//namaste, hii to every one
+//
 import java.lang.Class;
 import java.lang.reflect.*;
 
