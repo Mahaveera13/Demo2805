@@ -1,6 +1,6 @@
 
 //namaste, hii to every one
-//
+//I'm writing this programe for practice
 import java.lang.Class;
 import java.lang.reflect.*;
 
